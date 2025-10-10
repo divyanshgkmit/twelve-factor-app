@@ -1,12 +1,16 @@
-import React from 'react'
+import React from 'react';
 
 const Loading = () => {
   return (
-    <div className='h-screen w-screen flex gap-2 justify-center items-center'>
-        <div className='border-2 border-l-white  w-7 h-7 border-black rounded-full animate-spin'></div>
-        <h1>Loading...</h1>
+    <div
+      className="flex items-center justify-center h-screen w-screen bg-white"
+    >
+      <div className="flex items-center gap-3">
+        <div className="w-8 h-8 border-2 border-t-transparent border-black rounded-full animate-spin" />
+        <span className="text-lg font-medium text-gray-800">Loading...</span>
+      </div>
     </div>
-  )
-}
+  );
+};
 
-export default Loading
+export default Loading;
